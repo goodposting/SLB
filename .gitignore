@@ -1,0 +1,16 @@
+# runtime output
+serve.log
+serve.err.log
+*.log
+
+# node
+node_modules/
+npm-debug.log*
+
+# os
+.DS_Store
+Thumbs.db
+
+# local config or caches accidentally copied into the tree
+config.json
+cache/

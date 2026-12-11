@@ -1,0 +1,28 @@
+{
+  "name": "slb",
+  "version": "1.2.0",
+  "description": "Self-hosted, request-only Spicy Lyrics API for Spotify tracks. CLI and HTTP server, no developer key, no browser automation.",
+  "main": "slb.js",
+  "bin": {
+    "slb": "./slb.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "status": "node slb.js status",
+    "doctor": "node slb.js doctor",
+    "serve": "node slb.js serve",
+    "token": "node grab-token.js",
+    "bridge": "node slb.js bridge"
+  },
+  "keywords": [
+    "spotify",
+    "lyrics",
+    "karaoke",
+    "word-sync",
+    "lrclib",
+    "spicy-lyrics",
+    "self-hosted"
+  ]
+}
